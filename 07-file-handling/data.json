@@ -1,0 +1,17 @@
+{
+  "name": "Abhi Yadav",
+  "roll": 101,
+  "branch": "CSE",
+  "year": 2,
+  "subjects": [
+    "Python",
+    "DSA",
+    "DBMS",
+    "COA"
+  ],
+  "marks": {
+    "Python": 85,
+    "DSA": 90,
+    "DBMS": 78
+  }
+}

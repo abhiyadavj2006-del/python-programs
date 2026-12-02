@@ -1,0 +1,3 @@
+Hello, Python!
+This file was created by 01_read_write_file.py
+File handling is easy once you try it.
